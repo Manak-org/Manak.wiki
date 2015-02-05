@@ -1,4 +1,4 @@
-@section qg_intro_sec Introduction
+##Introduction
 
 So let us take a moment to understand the hierarchical structure that Manak
 uses. When manak.hpp is included in the project it also includes the master 
