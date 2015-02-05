@@ -1,6 +1,4 @@
-#Installing and Using Manak
-
-##<a name="Supported Compilers"></a>Supported Compilers
+##Supported Compilers
 Manak is tested on following compilers -
  - GNU G++(>= 4.7)
  - LLVM Clang++ (>= 3.2)
