@@ -8,7 +8,7 @@ saved. For example, if given '-r' options for running specific cases, only the
 benchmark cases satisfying the regular expression will be saved. See [Quick Guide](Quick Guide)
 for more information on running specific benchmarks.
 
-###Comparison framework Examples
+###<a href="Comparison Framework Examples"></a>Comparison Framework Examples
 ```cpp
 #include <iostream>
 
@@ -238,7 +238,7 @@ MANAK_AUTO_BENCHMARK_CASE(B2, lib2)
 
 The output of this code can be seen [HERE](http://manak-org.github.io/Manak/html/samples/comp_2.html).
 
-The examples shown in [Comparison framework Examples](#Comparison framework Examples) would work equivalently on this code in
+The examples shown in [Comparison framework Examples](#Comparison Framework Examples) would work equivalently on this code in
 time based comparison. Remember, all suites carry their own namespace.
 
 ```cpp
