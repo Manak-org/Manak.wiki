@@ -197,7 +197,7 @@ B1                            33.6
 In normal benchmarking module multiple libraries are compared against each other.
 The libraries can also be compared along time. The comparison framework of normal 
 module is built around the comparison structure of simple module. Time based 
-comparison structure of both modules is identical hence see [Comparison Framework of Simple Module](#Comparison Framework of Simple Module) for time 
+comparison structure of both modules is identical hence see [Comparison Framework of Simple Module](#Comparison Framework for Simple Module) for time 
 based comparison. In normal module comparison framework, libraries associed with 
 benchmark case are compared against each other.
 
