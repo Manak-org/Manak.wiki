@@ -1,6 +1,6 @@
 ##<a name="Comparison Framework for Simple Module"/>Comparison Framework for Simple Module
 In simple module, benchmark cases are added with a default library name. Understand
-the library concept by checking out [Manak Hierarchy](Manak Hierarchy). The current results can 
+the library concept by checking out [Manak Hierarchical Structure](Manak Hierarchical Structure). The current results can 
 be saved for comparison by passing '-s <filename>' command line option to the 
 executable. This saved file can be later loaded with '-c <filename>' for 
 comparison. Remember while saving, only the cases which actually ran will be 
