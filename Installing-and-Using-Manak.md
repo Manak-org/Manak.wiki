@@ -37,7 +37,7 @@ Manak for dynamic linkage you have to use CMake for windows.
 ##Using Manak
 To use manak you only have to add manak.hpp to your project, which will let you 
 use all the macros and functions available. But before including manak.hpp you 
-should set the environment for Manak. See @ref set_env. Check out @ref multi_file 
+should set the environment for Manak. See [Setting Environment](Setting Environment). Check out [Using Manak Effectively in Multi File Project](Using Manak Effectively in Multi File Project)
 to use Manak in multi file projects.
 
 ```cpp
