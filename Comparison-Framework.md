@@ -8,7 +8,7 @@ saved. For example, if given '-r' options for running specific cases, only the
 benchmark cases satisfying the regular expression will be saved. See [Quick Guide](Quick Guide)
 for more information on running specific benchmarks.
 
-###<a href="Comparison Framework Examples"></a>Comparison Framework Examples
+###<a name="Comparison Framework Examples"/>Comparison Framework Examples
 ```cpp
 #include <iostream>
 
