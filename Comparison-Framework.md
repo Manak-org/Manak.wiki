@@ -64,11 +64,11 @@ g++ -std=c++11 <name>.cpp
 ./a.out -c bench1.txt
 ```
 
-The output of this procedure will look like <a href="samples/comp_1.html">Sample HTML ouput</a>
+The output of this procedure will look like [Sample HTML ouput](http://manak-org.github.io/Manak/html/samples/comp_1.html)
 
 The sample TXT output is - 
 
-@code
+```
 ######################################################################
 #  Manak C++ Benchmarking Library                                    #
 #  Version 1.1.0                                                     #
@@ -78,9 +78,9 @@ The sample TXT output is -
 
        Case Name              bench               
 B1                            +30.7(3.4) 
-@endcode
+```
 
-Manak by default generates HTML output. Check out @ref out_format for more 
+Manak by default generates HTML output. Check out [Output Formats](Output Formats) for more 
 information on output formats.
 
 The value in the bracket is the old benchmarked value which was saved in 
@@ -89,11 +89,11 @@ the current benchmark is higher in magnitude. On the other hand if the current
 entry is lower in magnitude, output will show a negative sign. This comparison
 is done based on tolerance. Lack of sign implies the benchmarks are equivalent
 with respect to given tolerance. Here no tolerance value is given for 'B1' so 
-default tolerance is assumed(10 microseconds). See @ref set_env_mdt for setting 
+default tolerance is assumed(10 microseconds). See [Setting Environment](Setting Environment) for setting 
 default tolerance value. In comparison with tolerance 'value +- tolerance' is
 considered equivalent. Tolerance value can be given for a perticular benchmark 
 case with 'MANAK_AUTO_BENCHMARK_CASE_T' or 'MANAK_BENCHMARK_CASE_T'. See 
-@ref s_mod for more information on these macros.
+[Simple Module](http://manak-org.github.io/Manak/html/s_mod.html) for more information on these macros.
 
 For loading the appropriate old value into the benchmark case each benchmark 
 case is assigned a unique name. This unique name depends on its location in 
@@ -101,7 +101,7 @@ the hierarchy. Hence its not necessary to maintain the exact state of the
 benchmarking module to load the old saved results.
 
 For example let us change the code of <name>.cpp to -
-@code
+```cpp
 #include <iostream>
 
 #define MANAK_SIMPLE_MODULE bench
@@ -125,11 +125,11 @@ MANAK_AUTO_BENCHMARK_CASE(B2)
     for(size_t i = 0;i < 100000;i++);
   )
 }
-@endcode
+```
 
 In this case the output(TXT... HTML output will be similar) will look like - 
 
-@code
+```
 ######################################################################
 #  Manak C++ Benchmarking Library                                    #
 #  Version 1.0.0                                                     #
@@ -140,7 +140,7 @@ In this case the output(TXT... HTML output will be similar) will look like -
 
 B1                            +33.6(3.7)          
 B2                            337.2
-@endcode
+```
 
 Here only 'B1' is compared as only its old data was available. Here if we shift
 'B1' inside any suite, its unique signature will change and it won't be compared 
@@ -148,7 +148,7 @@ with the old entry. Also remember the values are loaded against the associated
 library in a benchmark case, changing the library name will also affect the 
 loading process.
 
-@code
+```cpp
 #include <iostream>
 
 #define MANAK_SIMPLE_MODULE bench
@@ -176,11 +176,11 @@ MANAK_AUTO_BENCHMARK_CASE(B2)
     for(size_t i = 0;i < 100000;i++);
   )
 }
-@endcode
+```
 
 The output(TXT) will be - 
 
-@code
+```
 ######################################################################
 #  Manak C++ Benchmarking Library                                    #
 #  Version master.0.0                                                #
@@ -191,18 +191,18 @@ The output(TXT) will be -
 
 B2                            339.7               
 B1                            33.6                
-@endcode
+```
 
-@section comp_nm Comparison Framework of Normal Module
+##Comparison Framework of Normal Module
 In normal benchmarking module multiple libraries are compared against each other.
 The libraries can also be compared along time. The comparison framework of normal 
 module is built around the comparison structure of simple module. Time based 
-comparison structure of both modules is identical hence see @ref comp_sm for time 
+comparison structure of both modules is identical hence see [Comparison Framework of Simple Module](#Comparison Framework of Simple Module) for time 
 based comparison. In normal module comparison framework, libraries associed with 
 benchmark case are compared against each other.
 
 For example -
-@code
+```cpp
 #include <iostream>
 
 #define MANAK_MODULE bench
@@ -234,14 +234,14 @@ MANAK_AUTO_BENCHMARK_CASE(B2, lib2)
     for(size_t i = 0;i < 1000;i++);
   )
 }
-@endcode
+```
 
-The output of this code can be seen <a href="samples/comp_2.html">HERE</a>.
+The output of this code can be seen [HERE](http://manak-org.github.io/Manak/html/samples/comp_2.html).
 
-The examples shown in @ref comp_sm_ex would work equivalently on this code in
+The examples shown in [Comparison framework Examples](#Comparison framework Examples) would work equivalently on this code in
 time based comparison. Remember, all suites carry their own namespace.
 
-@code
+```cpp
 #include <iostream>
 
 #define MANAK_MODULE bench
@@ -276,6 +276,6 @@ MANAK_AUTO_BENCHMARK_CASE(B2, lib2)
     for(size_t i = 0;i < 1000;i++);
   )
 }
-@endcode
+```
 
-And the output <a href="samples/comp_3.html">HERE</a>.
+And the output [HERE](http://manak-org.github.io/Manak/html/samples/comp_3.html).
