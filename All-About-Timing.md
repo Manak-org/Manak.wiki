@@ -1,5 +1,3 @@
-#All About Timing
-
 Let us start by timing the simplest function.
 
 ```cpp
@@ -62,4 +60,4 @@ MANAK_ADD_CASE(MANAK_CREATE_BENCHMARK_WITH_TEMPLATE(Test, fun)->AddArgs(0));
 ```
 
 'MANAK_ADD_BENCHMARK_WITH_TEMPLATE' creates a parametrized benchmark case. For
-more information on parametrized benchmarks check [[Test|Supported Compilers]].
+more information on parametrized benchmarks check [Parametrized Benchmarks](Parametrized Benchmarks).
