@@ -1,2 +1,25 @@
 #Welcome to the Manak Wiki!
-Manak is open-source C++ benchmarking and testing library. Manak seeks to create a framework where both benchmarking and testing can be done in one place.
+
+###Latest Stable Release: [Manak 2.0.0](https://github.com/Manak-org/Manak/archive/v2.0.0.zip)
+
+###Contact Us:
+ - Join IRC channel #manak on Freenode
+ - Get in touch with Gitter
+ - Or you can just drop a mail on sumedhghaisas@gmail.com
+
+##Introduction
+Manak unit benchmarking and testing library provides both easy to use and flexible 
+API. As both benchmarking and testing framework are combined into one, Manak comes
+handy for projects with continuous integration. Manak implements xUnit achitecture
+and improves upon it.
+
+Manak offers following unique features - 
+ - Timing and testing both in a single unit
+ - Comparison of implementation along time(for checking improvent)
+ - Manak groups for removing code redundancy
+ - Implements framework for randomized tests
+ - Complete regular expression support for running specific cases
+ - Supports HTML output generating, supports mulyipe output generating
+ - Supports both Static and Dynamic Linkage
+ - Implemented in C++11 and scalable to C++14
+ - No external dependency(Specially for Windows Users :D)
