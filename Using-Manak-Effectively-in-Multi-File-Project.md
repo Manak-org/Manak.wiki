@@ -22,7 +22,7 @@ with 'MANAK_SIMPLE_MODULE' or 'MANAK_MODULE'. Okay so ideally we should have a
 project initialization file which takes care of these things. Let us call it
 'proj_init.cpp'.
 
-```
+```cpp
 #define MANAK_INIT
 #define MANAK_AUTO_MAIN
 #define MANAK_SIMPLE_MODULE bench
@@ -35,7 +35,7 @@ to add files to this project.
 
 For example let us add file 'file1.cpp'.
 
-```
+```cpp
 #define MANAK_MODULE 
 
 #include <manak/manak.hpp>
