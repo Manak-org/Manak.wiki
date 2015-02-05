@@ -238,7 +238,7 @@ MANAK_AUTO_BENCHMARK_CASE(B2, lib2)
 
 The output of this code can be seen [HERE](http://manak-org.github.io/Manak/html/samples/comp_2.html).
 
-The examples shown in [Comparison framework Examples](#Comparison Framework Examples) would work equivalently on this code in
+The examples shown in [Comparison Framework Examples](#Comparison Framework Examples) would work equivalently on this code in
 time based comparison. Remember, all suites carry their own namespace.
 
 ```cpp
