@@ -21,7 +21,7 @@ The current testing framework of Manak is very basic and offers very litte optio
  - http://stackoverflow.com/questions/2350489/how-to-catch-segmentation-fault-in-linux
 
 ###Knowledge Prerequisite: 
-Understanding of C++ Exception Handling as the entire project will be almost based on it.
+Understanding of C++ Exception Handling as the entire project will be based on it.
 ###Expected Results:
  - WARNING and COMPARISON macros implemented completely(to be least)
  - Give verbose errors on core exception and segfaults
