@@ -25,4 +25,5 @@ Understanding of C++ Exception Handling as the entire project will be almost bas
 ###Expected Results:
  - WARNING and COMPARISON macros implemented completely(to be least)
  - Give verbose errors on core exception and segfaults
+
 ####Difficulty: Medium
