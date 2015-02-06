@@ -7,6 +7,8 @@ Currently a unit in Manak can time and test the code, but it would be nice to in
  - http://www.codeproject.com/Articles/393957/Cplusplus-Memory-Leak-Finder
  - http://www.cyberplusindia.com/blog/index.php/2008/10/18/overloading-new-and-delete-operators-in-c/
 
-###Knowledge Prerequisite: A very good command over C++ language
-###Expected Results: Memory consumption stats for each case in Manak
-###Difficulty: High
+###Knowledge Prerequisite: 
+A very good command over C++ language
+###Expected Results: 
+Memory consumption stats for each case in Manak
+###Difficulty: #####High
