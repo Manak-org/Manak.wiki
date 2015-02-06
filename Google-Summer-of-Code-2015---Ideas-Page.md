@@ -11,4 +11,4 @@ Currently a unit in Manak can time and test the code, but it would be nice to in
 A very good command over C++ language
 ###Expected Results: 
 Memory consumption stats for each case in Manak
-###Difficulty: #####High
+####Difficulty: High
