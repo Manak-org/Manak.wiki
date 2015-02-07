@@ -37,7 +37,7 @@ The current output is verbose but lacks the responsive user interface. A good th
  - http://en.wikipedia.org/wiki/XML - For XML
 
 ###Knowledge Prerequisite: 
-Everything involved in this project can be learned while doind it, some design skiils can come handy
+Everything involved in this project can be learned while doing it, some design skiils can come handy
 ###Expected Results:
  - Responsive output
  - Save the results in a well constructed format
