@@ -45,3 +45,18 @@ Everything involved in this project can be learned while doing it, some design s
  - Loading multiple files for compaison will be a bonus
 
 ####Difficulty: Easy
+
+##4. Multithreading Support for Manak
+Currenty any single case in Manak is run on a single thread, but in some situations user would like to check the performance of a function on multiple threads. Like iterations, tolerance and success percentage, another parameter should be given to user which will determine the number of threads this function will run. The project will also involve solving all the race condition occuring in global registration. These race conditions can occur while meauring time or registering the failure of the test. Check out the developer documntation of modules manak::TestMonitor and manak::ManakSuite for more information. Another issue which remains unsolved is how to deal with the collective information received from multiple threads. Some measure has to be given which combines this collective information into one index.  
+
+###Refernecd GitHub Issues: [#20](https://github.com/Manak-org/Manak/issues/20)
+###Useful Links: 
+ - http://www.bogotobogo.com/cplusplus/multithreaded4_cplusplus11.php
+
+###Knowledge Prerequisite:
+Hands on experiance with C++ multithreading 
+###Expected Results:
+ - User should be able to run a case on certain number of threads
+ - Manak should be abl to provide the user with an index based on the information collected from multiple threads
+ 
+####Difficulty: Hard
