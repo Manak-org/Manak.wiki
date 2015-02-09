@@ -57,6 +57,37 @@ Currenty any single case in Manak is run on a single thread, but in some situati
 Hands on experiance with C++ multithreading 
 ###Expected Results:
  - User should be able to run a case on certain number of threads
- - Manak should be abl to provide the user with an index based on the information collected from multiple threads
+ - Manak should be able to provide the user with an index based on the information collected from multiple threads
  
 ####Difficulty: Hard
+
+##5. Adding Support for Fixtures
+Manak implements groups to solve the problem of code redundancy. The cases in the group can share variables which are initialized only once in the GINIT function. This also helps reduce total run time. The difference between groups and fixtures, in very basic terms is that group cases can share variables where as fixture cases share code. When the same code is used by multiple cases there are 2 options to remove the redundancy, either use group which runs the code only once or use fixture which runs the code on start of every case initialized inside. There are situaltions where fixtures provide better support to users. Fixtures are part of the xUnit architecture, and it would be nice to implement them in Manak. The project will involve designing a good interface and implementing it inside the current framework. It would be great if fixtures are made to work inside manak groups as there are many more advantages of groups than just sharing variables. Check out [Using Groups](Using Groups) for better understanding. 
+
+###Refernecd Github Issues: None
+###Useful Links:
+ - http://en.wikipedia.org/wiki/XUnit
+ - Check out GoogleTest, I belive they have a very good API for fixtures
+ - http://alexott.net/en/cpp/CppTestingIntro.html
+
+###Knowledge Prerequisite:
+Experiance with C++ programming, especially with C++ templates
+###Expected Results:
+ - Good enough API to use fixtures in Manak
+ - User should be able to define and use fixture inside groups
+
+####Difficulty: Medium
+
+##6. Compiler Like Output for Testing Framework
+Currently Manak supports 2 output handlers, HTML and TXT. Both of these handlers generate a detailed report about both timing and testing. It would be nice to generate a compiler like output for testing framework such that Manak can be integrated inside any development environment. The output should provide the file name, line number and associated errors or warnings. For example, valgrind generates such an output which helps users integrate it inside development environments like CodeBlocks etc. The project will involve figuring out how to track file name and line number for the raised errors and warnings and how to trace stack calls.
+
+###Refernecd GitHub Issues: [#21](https://github.com/Manak-org/Manak/issues/21)
+###Useful Links: 
+ - cppUnit testing framework generates this kind of output, take a look for help
+
+###Knowledge Prerequisite: 
+Everything involved in this project can be learned while doing it
+###Expected Results:
+ - A working and well constructed compiler like output
+
+####Difficulty: Easy
