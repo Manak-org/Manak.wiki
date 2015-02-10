@@ -9,7 +9,7 @@
 #Proposal Guidelines
  - Check out [GSOC 2015 Proposal Template](GSOC 2015 Proposal Template).
  - Student are allowed to add stuff to the proposal as long as they provide the information stated in the template.
- - We as developers know that it is very difficult to correct predict the timeline before starting the project but we still encourage students to provide a tentative timeline which reflects planning skills. Tentative timeline improves coordination between mentor and student, and helps with evaluations. 
+ - We, as developers know that it is very difficult to predict the timeline before starting the project but we still encourage students to provide a tentative timeline(reflects planning skills). Tentative timeline improves coordination between mentor and student, and helps with evaluations. 
 
 #Ideas List
 
