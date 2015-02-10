@@ -6,7 +6,7 @@
 3. **Abstract**
 4. **Background and Importance(required only if the project is outside suggested ideas)**
 5. **The Detailed Project**
-6. **Proposed Timeline**
+6. **Tentative Timeline**
 7. **Background Work Done(if applicable)**
      - GitHub commits or issues
 8. **Something About Yourself**
