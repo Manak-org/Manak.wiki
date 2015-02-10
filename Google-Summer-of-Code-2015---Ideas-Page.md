@@ -7,7 +7,15 @@
  - Each idea provides at least 1 GitHub issue where students can take part in the active development.
 
 #Ideas List
-##1. Adding Memory Usage Statistics to Manak
+
+ - 1. [Adding Memory Usage Statistics to Manak](#Adding Memory Usage Statistics to Manak) Difficulty: High
+ - 2. [Improvement of Testing Framework](#Improvement of Testing Framework) Difficulty: Medium
+ - 3. [Responsive Output Generation](#Responsive Output Generation) Difficulty: Easy
+ - 4. [Multithreading Support for Manak](#Multithreading Support for Manak) Difficulty: Hard
+ - 5. [Adding Support for Fixtures](#Adding Support for Fixtures) Difficulty: Medium
+ - 6. [Compiler Like Output for Testing Framework](#Compiler Like Output for Testing Framework) Difficulty: Easy
+
+##1. <a name = "Adding Memory Usage Statistics to Manak"/>Adding Memory Usage Statistics to Manak
 ###Brief Explanation:  
 Currently a unit in Manak can time and test the code, but it would be nice to incorporate the memory consumption stats of each unit. When 2 implementations passes all the tests, they can be compared against each other with the comparison framework given in Manak, but the comparison currently is only based on time measurements. But In some situation the memory consumption is a deciding factor. Taking inspiration from Valgrind which tracks every assigned memory, Manak would like to start with computing total memory usage of every benchmark and test case. 
 ###Referenced GitHub Issue(s): [#2](https://github.com/Manak-org/Manak/issues/2)
@@ -23,7 +31,7 @@ Memory consumption stats for each case in Manak
 ####Difficulty: High
 ####Mentor: Sumedh Ghaisas(IRC: sumedhghaisas, Gitter:sumedhghaisas, E-Mail: sumedhghaisas@gmail.com)
 
-##2. Improvement of Testing Framework
+##2. <a name = "Improvement of Testing Framework"/>Improvement of Testing Framework
 ###Brief Explanation:  
 The current testing framework of Manak is very basic and offers very litte options for users. It would be better to provide wide variety of usefull macros which can print better failure messages. The referenced GitHub issues provides some starting points. The other thing the testing framework is lacking is environment setup, like to catching core c++ exception and maybe even segfaults. The provided links may be helpful in understanding how to do it, but still the major work remains in integrating it with the current framework. Any more useful improvements will be happily accepted. 
 ###Referenced GitHub Issues: [#19](https://github.com/Manak-org/Manak/issues/19), [#18](https://github.com/Manak-org/Manak/issues/18), [#17](https://github.com/Manak-org/Manak/issues/17)
@@ -40,7 +48,7 @@ Understanding of C++ Exception Handling as the entire project will be based on i
 ####Difficulty: Medium
 ####Mentor: Sumedh Ghaisas(IRC: sumedhghaisas, Gitter:sumedhghaisas, E-Mail: sumedhghaisas@gmail.com)
 
-##3. Responsive Output Generation 
+##3. <a name = "Responsive Output Generation"/>Responsive Output Generation
 ###Brief Explanation: 
 The current output is verbose but lacks the responsive user interface. A good thing to add would be a tree view which will show the hierarchy of suites and cases. Also currently the comparison part is handled by C++, it would be better for the output(The generated HTML page, add some scripting code for loading) to handle it. That way to compare a new implementation with many older implementations we don't have to run the new implementation again and again with different command line arguments, just generate a ouput of the new implementation and let the output worry about the comparison. Maybe in the future this can be used to load multiple files for comparison(maybe generate graphs). This will also imply that we need to store the results in well constructed form(like XML) so that responsive output can load the previously stored results easily. The project will involve generation of responsive output which will have a mechanism to load a previously stored results for comparison. It will also involve support for XML(or similar) report generation which will be loaded by the responsive output.
 ###Referenced GitHub Issues: None
@@ -59,7 +67,7 @@ Everything involved in this project can be learned while doing it, some design s
 ####Difficulty: Easy
 ####Mentor: Nishant Mal(IRC: nish_mal30, Gitter:nishantmal, E-Mail:mal.nishant2@gmail.com)
 
-##4. Multithreading Support for Manak
+##4. <a name = "Multithreading Support for Manak"/>Multithreading Support for Manak
 ###Brief Explanation:  
 Currenty any single case in Manak is run on a single thread, but in some situations user would like to check the performance of a function on multiple threads. Like iterations, tolerance and success percentage, another parameter should be given to user which will determine the number of threads this function will run. The project will also involve solving all the race condition occuring in global registration. These race conditions can occur while meauring time or registering the failure of the test. Check out the developer documntation of modules manak::TestMonitor and manak::ManakSuite for more information. Another issue which remains unsolved is how to deal with the collective information received from multiple threads. Some measure has to be given which combines this collective information into one index.  
 
@@ -76,7 +84,7 @@ Hands on experiance with C++ multithreading
 ####Difficulty: Hard
 ####Mentor: Sumedh Ghaisas(IRC: sumedhghaisas, Gitter:sumedhghaisas, E-Mail: sumedhghaisas@gmail.com)
 
-##5. Adding Support for Fixtures
+##5. <a name = "Adding Support for Fixtures"/>Adding Support for Fixtures
 ###Brief Explanation:  
 Manak implements groups to solve the problem of code redundancy. The cases in the group can share variables which are initialized only once in the GINIT function. This also helps reduce total run time. The difference between groups and fixtures, in very basic terms is that group cases can share variables where as fixture cases share code. When the same code is used by multiple cases there are 2 options to remove the redundancy, either use group which runs the code only once or use fixture which runs the code on start of every case initialized inside. There are situaltions where fixtures provide better support to users. Fixtures are part of the xUnit architecture, and it would be nice to implement them in Manak. The project will involve designing a good interface and implementing it inside the current framework. It would be great if fixtures are made to work inside manak groups as there are many more advantages of groups than just sharing variables. Check out [Using Groups](Using Groups) for better understanding. 
 
@@ -95,7 +103,7 @@ Experiance with C++ programming, especially with C++ templates
 ####Difficulty: Medium
 ####Mentor: Nishant Mal(IRC: nish_mal30, Gitter:nishantmal, E-Mail:mal.nishant2@gmail.com)
 
-##6. Compiler Like Output for Testing Framework
+##6. <a name = "Compiler Like Output for Testing Framework"/>Compiler Like Output for Testing Framework
 ###Brief Explanation:  
 Currently Manak supports 2 output handlers, HTML and TXT. Both of these handlers generate a detailed report about both timing and testing. It would be nice to generate a compiler like output for testing framework such that Manak can be integrated inside any development environment. The output should provide the file name, line number and associated errors or warnings. For example, valgrind generates such an output which helps users integrate it inside development environments like CodeBlocks etc. The project will involve figuring out how to track file name and line number for the raised errors and warnings and how to trace stack calls.
 
