@@ -15,6 +15,7 @@ Memory consumption stats for each case in Manak
 ####Mentor: Sumedh Ghaisas(Nick: sumedhghaisas)
 
 ##2. Improvement of Testing Framework
+###Brief Explanation:  
 The current testing framework of Manak is very basic and offers very litte options for users. It would be better to provide wide variety of usefull macros which can print better failure messages. The referenced GitHub issues provides some starting points. The other thing the testing framework is lacking is environment setup, like to catching core c++ exception and maybe even segfaults. The provided links may be helpful in understanding how to do it, but still the major work remains in integrating it with the current framework. Any more useful improvements will be happily accepted. 
 ###Referenced GitHub Issues: [#19](https://github.com/Manak-org/Manak/issues/19), [#18](https://github.com/Manak-org/Manak/issues/18), [#17](https://github.com/Manak-org/Manak/issues/17)
 ###Useful Links:
@@ -50,6 +51,7 @@ Everything involved in this project can be learned while doing it, some design s
 ####Mentor: Nishant Mal(Nick: nishantmal)
 
 ##4. Multithreading Support for Manak
+###Brief Explanation:  
 Currenty any single case in Manak is run on a single thread, but in some situations user would like to check the performance of a function on multiple threads. Like iterations, tolerance and success percentage, another parameter should be given to user which will determine the number of threads this function will run. The project will also involve solving all the race condition occuring in global registration. These race conditions can occur while meauring time or registering the failure of the test. Check out the developer documntation of modules manak::TestMonitor and manak::ManakSuite for more information. Another issue which remains unsolved is how to deal with the collective information received from multiple threads. Some measure has to be given which combines this collective information into one index.  
 
 ###Refernecd GitHub Issues: [#20](https://github.com/Manak-org/Manak/issues/20)
@@ -66,6 +68,7 @@ Hands on experiance with C++ multithreading
 ####Mentor: Sumedh Ghaisas
 
 ##5. Adding Support for Fixtures
+###Brief Explanation:  
 Manak implements groups to solve the problem of code redundancy. The cases in the group can share variables which are initialized only once in the GINIT function. This also helps reduce total run time. The difference between groups and fixtures, in very basic terms is that group cases can share variables where as fixture cases share code. When the same code is used by multiple cases there are 2 options to remove the redundancy, either use group which runs the code only once or use fixture which runs the code on start of every case initialized inside. There are situaltions where fixtures provide better support to users. Fixtures are part of the xUnit architecture, and it would be nice to implement them in Manak. The project will involve designing a good interface and implementing it inside the current framework. It would be great if fixtures are made to work inside manak groups as there are many more advantages of groups than just sharing variables. Check out [Using Groups](Using Groups) for better understanding. 
 
 ###Refernecd Github Issues: None
@@ -84,6 +87,7 @@ Experiance with C++ programming, especially with C++ templates
 ####Mentor: Nishant Mal(Nick: nishantmal)
 
 ##6. Compiler Like Output for Testing Framework
+###Brief Explanation:  
 Currently Manak supports 2 output handlers, HTML and TXT. Both of these handlers generate a detailed report about both timing and testing. It would be nice to generate a compiler like output for testing framework such that Manak can be integrated inside any development environment. The output should provide the file name, line number and associated errors or warnings. For example, valgrind generates such an output which helps users integrate it inside development environments like CodeBlocks etc. The project will involve figuring out how to track file name and line number for the raised errors and warnings and how to trace stack calls.
 
 ###Refernecd GitHub Issues: [#21](https://github.com/Manak-org/Manak/issues/21)
