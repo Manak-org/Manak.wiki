@@ -1,3 +1,12 @@
+#Guidlines
+ - The following ideas list is ranked based on significance and near future requirements of Manak. 
+ - Each idea provides a prospective mentor along with his nick on Gitter and IRC. It also provides email of   that mentor so that students can get in touch, even if the mentor is not available online at the moment.
+ - Students please note that subject of any mail should be specifically stated, 'GSOC 2015 ' followed by the idea number and the type of the query. In such scenario a mentor is obliged to reply under 12 hours. 
+ - Students are encouraged to build on the following ideas but a new idea will be treated with equal importance as long as it looks forward to the goals of Manak. 
+ - New ideas can be discussed with Sumedh Ghaisas(IRC: sumedhghaisas, Gitter:sumedhghaisas, E-Mail: sumedhghaisas@gmail.com). The subject of such interactions should be 'GSOC 2015 ' followed by the title.
+ - Each idea provides at least 1 GitHub issue where students can take part in the active development.
+
+#Ideas List
 ##1. Adding Memory Usage Statistics to Manak
 ###Brief Explanation:  
 Currently a unit in Manak can time and test the code, but it would be nice to incorporate the memory consumption stats of each unit. When 2 implementations passes all the tests, they can be compared against each other with the comparison framework given in Manak, but the comparison currently is only based on time measurements. But In some situation the memory consumption is a deciding factor. Taking inspiration from Valgrind which tracks every assigned memory, Manak would like to start with computing total memory usage of every benchmark and test case. 
@@ -12,7 +21,7 @@ A very good command over C++ language
 ###Expected Results: 
 Memory consumption stats for each case in Manak
 ####Difficulty: High
-####Mentor: Sumedh Ghaisas(Nick: sumedhghaisas)
+####Mentor: Sumedh Ghaisas(IRC: sumedhghaisas, Gitter:sumedhghaisas, E-Mail: sumedhghaisas@gmail.com)
 
 ##2. Improvement of Testing Framework
 ###Brief Explanation:  
@@ -29,7 +38,7 @@ Understanding of C++ Exception Handling as the entire project will be based on i
  - Give verbose errors on core exception and segfaults
 
 ####Difficulty: Medium
-####Mentor: Sumedh Ghaisas(Nick: sumedhghaisas)
+####Mentor: Sumedh Ghaisas(IRC: sumedhghaisas, Gitter:sumedhghaisas, E-Mail: sumedhghaisas@gmail.com)
 
 ##3. Responsive Output Generation 
 ###Brief Explanation: 
@@ -48,7 +57,7 @@ Everything involved in this project can be learned while doing it, some design s
  - Loading multiple files for compaison will be a bonus
 
 ####Difficulty: Easy
-####Mentor: Nishant Mal(Nick: nishantmal)
+####Mentor: Nishant Mal(IRC: nish_mal30, Gitter:nishantmal, E-Mail:mal.nishant2@gmail.com)
 
 ##4. Multithreading Support for Manak
 ###Brief Explanation:  
@@ -65,7 +74,7 @@ Hands on experiance with C++ multithreading
  - Manak should be able to provide the user with an index based on the information collected from multiple threads
  
 ####Difficulty: Hard
-####Mentor: Sumedh Ghaisas
+####Mentor: Sumedh Ghaisas(IRC: sumedhghaisas, Gitter:sumedhghaisas, E-Mail: sumedhghaisas@gmail.com)
 
 ##5. Adding Support for Fixtures
 ###Brief Explanation:  
@@ -84,7 +93,7 @@ Experiance with C++ programming, especially with C++ templates
  - User should be able to define and use fixture inside groups
 
 ####Difficulty: Medium
-####Mentor: Nishant Mal(Nick: nishantmal)
+####Mentor: Nishant Mal(IRC: nish_mal30, Gitter:nishantmal, E-Mail:mal.nishant2@gmail.com)
 
 ##6. Compiler Like Output for Testing Framework
 ###Brief Explanation:  
@@ -100,4 +109,4 @@ Everything involved in this project can be learned while doing it
  - A working and well constructed compiler like output
 
 ####Difficulty: Easy
-####Mentor: Sumedh Ghaisas(Nick: sumedhghaisas)
+####Mentor: Sumedh Ghaisas(IRC: sumedhghaisas, Gitter:sumedhghaisas, E-Mail: sumedhghaisas@gmail.com)
