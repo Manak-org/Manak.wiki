@@ -1,8 +1,8 @@
 #Student Guidelines
  - The following ideas list is ranked based on significance and near future requirements of Manak. 
- - Each idea provides a prospective mentor along with his nick on Gitter and IRC. It also provides email of   that mentor so that students can get in touch, even if the mentor is not available online at the moment.
- - Students please note that subject of any mail should be specifically stated, 'GSOC 2015 ' followed by the idea number and the type of the query. In such scenario a mentor is obliged to reply under 12 hours. 
- - Students are encouraged to build on the following ideas but a new idea will be treated with equal importance as long as it looks forward to the goals of Manak. 
+ - Each idea is associated with a prospective mentor along with his nick on Gitter and IRC. The email id of the mentor is also given so that students can get in touch, even if the mentor isn't available online at the moment.
+ - Students please note that, subject of any mail should be specifically stated, 'GSOC 2015 ' followed by the idea number and the type of the query. In such a scenario, the mentor is obliged to reply under 12 hours. 
+ - Students are encouraged to build on the following ideas however a new idea will be treated with equal importance as long as it looks forward to the goals of Manak. 
  - New ideas can be discussed with Sumedh Ghaisas(IRC: sumedhghaisas, Gitter:sumedhghaisas, E-Mail: sumedhghaisas@gmail.com). The subject of such interactions should be 'GSOC 2015 ' followed by the title.
  - Each idea provides at least 1 GitHub issue where students can take part in the active development.
 
