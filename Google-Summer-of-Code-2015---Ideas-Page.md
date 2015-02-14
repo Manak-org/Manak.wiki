@@ -70,7 +70,7 @@ Everything involved in this project can be learned while doing it, some design s
  - Loading multiple files for compaison will be a bonus
 
 ####Difficulty: Easy
-####Mentor: Nishant Mal(IRC: nish_mal30, Gitter:nishantmal, E-Mail:mal.nishant2@gmail.com)
+####Mentor: Chinmay (IRC: chinmay2312, Gitter:, E-Mail:chinmay2312@gmail.com)
 
 ##4. <a name = "Multithreading Support for Manak"/>Multithreading Support for Manak
 ###Brief Explanation:  
@@ -106,7 +106,7 @@ Experiance with C++ programming, especially with C++ templates
  - User should be able to define and use fixture inside groups
 
 ####Difficulty: Medium
-####Mentor: Nishant Mal(IRC: nish_mal30, Gitter:nishantmal, E-Mail:mal.nishant2@gmail.com)
+####Mentor: Sumedh Ghaisas(IRC: sumedhghaisas, Gitter:sumedhghaisas, E-Mail: sumedhghaisas@gmail.com)
 
 ##6. <a name = "Compiler Like Output for Testing Framework"/>Compiler Like Output for Testing Framework
 ###Brief Explanation:  
@@ -122,4 +122,4 @@ Everything involved in this project can be learned while doing it
  - A working and well constructed compiler like output
 
 ####Difficulty: Easy
-####Mentor: Sumedh Ghaisas(IRC: sumedhghaisas, Gitter:sumedhghaisas, E-Mail: sumedhghaisas@gmail.com)
+####Mentor: Jay Dusara(IRC: dusara39, Gitter:JayDusara, E-Mail: dusara39@gmail.com)
