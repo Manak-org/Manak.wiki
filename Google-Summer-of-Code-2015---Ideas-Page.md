@@ -70,7 +70,7 @@ Everything involved in this project can be learned while doing it, some design s
  - Loading multiple files for compaison will be a bonus
 
 ####Difficulty: Easy
-####Mentor: Chinmay (IRC: chinmay2312, Gitter:, E-Mail:chinmay2312@gmail.com)
+####Mentor: Chinmay Gangal(IRC: chinmay2312, Gitter:, E-Mail:chinmay2312@gmail.com)
 
 ##4. <a name = "Multithreading Support for Manak"/>Multithreading Support for Manak
 ###Brief Explanation:  
