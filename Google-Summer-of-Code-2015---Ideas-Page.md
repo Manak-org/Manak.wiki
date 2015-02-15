@@ -1,6 +1,7 @@
 #Student Guidelines
  - The following ideas list is ranked based on significance and near future requirements of Manak. 
  - Each idea is associated with a prospective mentor along with his nick on Gitter and IRC. The email id of the mentor is also given so that students can get in touch, even if the mentor isn't available online at the moment.
+ - Secondary mentor is also provided in case mentor takes a short leave during coding period. In such a scenario secondary mentor will guide the students during that leave. 
  - Students please note that, subject of any mail should be specifically stated, 'GSOC 2015 ' followed by the idea number and the type of the query. In such a scenario, the mentor is obliged to reply under 12 hours. 
  - Students are encouraged to build on the following ideas however a new idea will be treated with equal importance as long as it looks forward to the goals of Manak. 
  - New ideas can be discussed with Sumedh Ghaisas(IRC: sumedhghaisas, Gitter:sumedhghaisas, E-Mail: sumedhghaisas@gmail.com). The subject of such interactions should be 'GSOC 2015 ' followed by the title.
@@ -34,7 +35,8 @@ A very good command over C++ language
 ###Expected Results: 
 Memory consumption stats for each case in Manak
 ####Difficulty: High
-####Mentor: Sumedh Ghaisas(IRC: sumedhghaisas, Gitter:sumedhghaisas, E-Mail: sumedhghaisas@gmail.com)
+####Prospective Mentor: Sumedh Ghaisas(IRC: sumedhghaisas, Gitter:sumedhghaisas, E-Mail: sumedhghaisas@gmail.com)
+####Secondary Mentor: Nishant Mal(E-Mail: mal.nishant2@gmail.com)
 
 ##2. <a name = "Improvement of Testing Framework"/>Improvement of Testing Framework
 ###Brief Explanation:  
@@ -51,7 +53,8 @@ Understanding of C++ Exception Handling as the entire project will be based on i
  - Give verbose errors on core exception and segfaults
 
 ####Difficulty: Medium
-####Mentor: Sumedh Ghaisas(IRC: sumedhghaisas, Gitter:sumedhghaisas, E-Mail: sumedhghaisas@gmail.com)
+####Prospective Mentor: Sumedh Ghaisas(IRC: sumedhghaisas, Gitter:sumedhghaisas, E-Mail: sumedhghaisas@gmail.com)
+####Secondry Mentor: Jay Dusara(E-Mail: dusara39@gmail.com)
 
 ##3. <a name = "Responsive Output Generation"/>Responsive Output Generation
 ###Brief Explanation: 
@@ -70,7 +73,8 @@ Everything involved in this project can be learned while doing it, some design s
  - Loading multiple files for compaison will be a bonus
 
 ####Difficulty: Easy
-####Mentor: Chinmay Gangal(IRC: chinmay2312, Gitter: chinmay2312:, E-Mail:chinmay2312@gmail.com)
+####Prospective Mentor: Chinmay Gangal(IRC: chinmay2312, Gitter: chinmay2312:, E-Mail:chinmay2312@gmail.com)
+####Secondary Mentor: Jay Dusara(E-Mail: dusara39@gmail.com)
 
 ##4. <a name = "Multithreading Support for Manak"/>Multithreading Support for Manak
 ###Brief Explanation:  
@@ -87,7 +91,8 @@ Hands on experiance with C++ multithreading
  - Manak should be able to provide the user with an index based on the information collected from multiple threads
  
 ####Difficulty: Hard
-####Mentor: Sumedh Ghaisas(IRC: sumedhghaisas, Gitter:sumedhghaisas, E-Mail: sumedhghaisas@gmail.com)
+####Prospective Mentor: Sumedh Ghaisas(IRC: sumedhghaisas, Gitter:sumedhghaisas, E-Mail: sumedhghaisas@gmail.com)
+####Secondary Mentor: Nishant Mal(E-Mail: mal.nishant2@gmail.com)
 
 ##5. <a name = "Adding Support for Fixtures"/>Adding Support for Fixtures
 ###Brief Explanation:  
@@ -106,7 +111,8 @@ Experiance with C++ programming, especially with C++ templates
  - User should be able to define and use fixture inside groups
 
 ####Difficulty: Medium
-####Mentor: Sumedh Ghaisas(IRC: sumedhghaisas, Gitter:sumedhghaisas, E-Mail: sumedhghaisas@gmail.com)
+####Prospective Mentor: Sumedh Ghaisas(IRC: sumedhghaisas, Gitter:sumedhghaisas, E-Mail: sumedhghaisas@gmail.com)
+####Secondary Mentor: Nishant Mal(E-Mail: mal.nishant2@gmail.com)
 
 ##6. <a name = "Compiler Like Output for Testing Framework"/>Compiler Like Output for Testing Framework
 ###Brief Explanation:  
@@ -122,4 +128,5 @@ Everything involved in this project can be learned while doing it
  - A working and well constructed compiler like output
 
 ####Difficulty: Easy
-####Mentor: Jay Dusara(IRC: dusara39, Gitter:JayDusara, E-Mail: dusara39@gmail.com)
+####Prospective Mentor: Jay Dusara(IRC: dusara39, Gitter:JayDusara, E-Mail: dusara39@gmail.com)
+####Secondary Mentor: Chinmay Gangal(E-Mail:chinmay2312@gmail.com)
